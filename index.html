@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Florida Keys coral bleaching map</title>
 <style>
+:root{color-scheme:light;--background:#fff;--foreground:#192a37;--muted-foreground:#506273;--secondary:#fffdf7;--blue:#77b6e8;--destructive:#a52c26}
+@supports (color: light-dark(white, black)) {
 :root{color-scheme:light dark;--background:light-dark(#fff,#18232c);--foreground:light-dark(#192a37,#f1f6f9);--muted-foreground:light-dark(#506273,#abbecb);--secondary:light-dark(#fffdf7,#384854);--blue:light-dark(#77b6e8,#507d9e);--destructive:light-dark(#a52c26,#ff8d88)}
+}
 body{margin:0;background:var(--background);color:var(--foreground);font:16px/1.5 system-ui,sans-serif}
 main{max-width:860px;margin:24px auto;padding:0 16px}
 button,select{font:inherit;max-width:100%;padding:.25rem .5rem}
@@ -35,7 +38,7 @@ button,select{font:inherit;max-width:100%;padding:.25rem .5rem}
     #fk-bleaching [hidden]{display:none!important}
     #fk-bleaching .fk-map { display:block; width:100%; height:auto; margin:.7rem 0 .45rem; }
     #fk-bleaching .fk-land { fill:var(--secondary); stroke:var(--muted-foreground); stroke-width:.75; }
-    #fk-bleaching .fk-water { fill:color-mix(in srgb,var(--blue,var(--viz-series-1)) 10%,var(--background)); }
+    #fk-bleaching .fk-water { fill:#f1f8fd; fill:color-mix(in srgb,var(--blue,var(--viz-series-1)) 10%,var(--background)); }
     #fk-bleaching .fk-dot { stroke:var(--foreground); stroke-width:.55; }
     #fk-bleaching .fk-selection { pointer-events:none; fill:none; stroke:var(--foreground); stroke-width:2.5; }
     #fk-bleaching .fk-selection-underlay { stroke:var(--background); stroke-width:6; }
